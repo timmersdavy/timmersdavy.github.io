@@ -7,12 +7,13 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://timmersdesign.be/wat-claude-doet/</loc>
+    <loc>https://timmersdesign.be/quickscan.html</loc>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://timmersdesign.be/over-mij</loc>
+    <loc>https://timmersdesign.be/over-mij/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -60,12 +61,6 @@
   </url>
   <url>
     <loc>https://timmersdesign.be/blog/website-voor-horecazaak.html</loc>
-    <lastmod>2026-10-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://timmersdesign.be/blog/kerstmarketing-kleine-ondernemingen.html</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

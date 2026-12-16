@@ -43,7 +43,7 @@
   "name": "Davy Timmers",
   "jobTitle": "Webdesigner",
   "description": "Webdesigner uit Tessenderlo-Ham en eigenaar van TimmersDesign. Bouwt websites voor zelfstandigen, kmo's en horeca in Limburg en de Kempen.",
-  "url": "https://timmersdesign.be/over-mij",
+  "url": "https://timmersdesign.be/over-mij/",
   "worksFor": {"@id": "https://timmersdesign.be/#bedrijf"}
  },
  "vatID": "BE1040022716",
@@ -104,7 +104,7 @@
  "sameAs": [
   "https://www.instagram.com/timmersdesign.be/",
   "https://www.facebook.com/profile.php?id=1266099989910614",
-  "https://trustlocal.be/limburg/tessenderlo/webdesign/"
+  "https://www.trustpilot.com/review/timmersdesign.be"
  ],
  "hasOfferCatalog": {
   "@type": "OfferCatalog",
@@ -136,14 +136,14 @@
    },
    {
     "@type": "Offer",
-    "name": "AI-medewerker Starter",
-    "price": "750",
+    "name": "Onderhoud Plus",
+    "price": "69",
     "priceCurrency": "EUR"
    },
    {
     "@type": "Offer",
-    "name": "Kerstpakket horeca (affiche, raamsticker, 3 posts)",
-    "price": "140",
+    "name": "AI-medewerker Starter",
+    "price": "750",
     "priceCurrency": "EUR"
    },
    {
@@ -354,24 +354,34 @@ nav{
 .reel-strip h3{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:600;margin-bottom:0.5rem}
 .reel-strip p{font-size:0.92rem;color:var(--graphite);max-width:44ch;line-height:1.6;margin-bottom:1.4rem}
 @media(max-width:768px){.reel-strip{grid-template-columns:1fr;padding:1.6rem}.reel-strip video{max-width:280px;margin:0 auto}}
+.flag-strip{margin-top:3.5rem;border:1px solid var(--line);background:var(--white);padding:2.4rem;display:grid;grid-template-columns:minmax(0,1.3fr) 1fr;gap:2.4rem;align-items:center}
+.flag-strip h3{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:600;margin-bottom:0.5rem}
+.flag-strip p{font-size:0.92rem;color:var(--graphite);max-width:44ch;line-height:1.6;margin-bottom:1.4rem}
+.flag-scene{position:relative;padding-top:18px;height:clamp(190px,26vw,260px)}
+.flag-pole{position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--graphite-soft)}
+.flag-pole::before{content:"";position:absolute;left:-3px;top:-8px;width:14px;height:14px;border-radius:50%;background:var(--stamp)}
+#flag-wave{position:relative;margin-left:8px;width:calc(100% - 8px);max-width:520px;height:clamp(110px,16vw,150px);display:flex}
+.flag-slice{flex:1;overflow:hidden;position:relative;will-change:transform}
+.flag-art{position:absolute;top:0;left:0;height:100%;background:var(--ink);color:#fff;display:flex;align-items:center;gap:clamp(10px,2.4vw,20px);padding:0 clamp(12px,3vw,26px);overflow:hidden}
+.flag-art::before,.flag-art::after{content:"";position:absolute;left:0;right:0;height:5px;background:var(--stamp)}
+.flag-art::before{top:9px}.flag-art::after{bottom:9px}
+.flag-badge{flex:none;width:clamp(62px,11vw,92px);aspect-ratio:1;border-radius:50%;background:#fff;overflow:hidden}
+.flag-badge img{display:block;width:100%;height:100%}
+.flag-name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(.95rem,2.8vw,1.55rem);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;line-height:1}
+.flag-name b{color:var(--stamp);font-weight:700}
+.flag-tag{font-family:'Space Grotesk',sans-serif;font-size:clamp(.5rem,1.2vw,.64rem);letter-spacing:.14em;text-transform:uppercase;margin-top:6px;white-space:nowrap;opacity:.9}
+@media(max-width:768px){.flag-strip{grid-template-columns:1fr;padding:1.6rem}}
+.bv-gallery{margin-top:2.4rem}
+.bv-gallery h3{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:600;margin-bottom:0.5rem}
+.bv-gallery .bv-intro{font-size:0.92rem;color:var(--graphite);max-width:60ch;line-height:1.6;margin-bottom:1.6rem}
+.bv-grid{columns:3 260px;column-gap:1.2rem}
+.bv-item{break-inside:avoid;margin:0 0 1.2rem;border:1px solid var(--line);background:var(--white)}
+.bv-item img{display:block;width:100%;height:auto}
+.bv-item figcaption{font-family:'Space Grotesk',sans-serif;font-size:0.82rem;color:var(--graphite);padding:0.6rem 0.8rem;line-height:1.4}
+.bv-item figcaption b{color:var(--ink);font-weight:600}
 
 
-/* KERST 2026 */
-.kerst{margin:0 0 3.5rem;border:1.5px solid var(--stamp);background:var(--white);padding:2.4rem;position:relative}
-.kerst-tag{position:absolute;top:-0.8rem;left:2rem;background:var(--stamp);color:#fff;font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:600;letter-spacing:0.08em;padding:0.3rem 0.7rem;text-transform:uppercase}
-.kerst h3{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:600;margin-bottom:0.5rem}
-.kerst h3 em{color:var(--stamp);font-style:italic}
-.kerst>p{font-size:0.97rem;color:var(--graphite);max-width:60ch;line-height:1.6}
-.kerst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem 2rem;margin:1.6rem 0;padding:1.2rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.kerst-grid div{font-size:0.92rem;line-height:1.5;color:var(--graphite)}
-.kerst-grid b{display:block;font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:0.98rem;font-weight:600;margin-bottom:0.25rem}
-.kerst-prices{display:flex;flex-wrap:wrap;gap:2.2rem;align-items:flex-end;justify-content:space-between}
-.kerst-prices span{font-family:'Space Grotesk',sans-serif;font-size:0.82rem;color:var(--graphite-soft);display:block}
-.kerst-prices strong{font-family:'Space Grotesk',sans-serif;font-size:1.35rem;font-weight:600}
-.kerst-deadline{font-family:'Space Grotesk',sans-serif;font-size:0.85rem;color:var(--stamp);font-weight:600;margin-top:1.2rem}
-.kerst-affiche{display:block;margin-top:1.6rem;max-width:340px}
-.kerst-affiche img{display:block;width:100%;height:auto;border:1px solid var(--line)}
-@media(max-width:768px){.kerst-grid{grid-template-columns:1fr 1fr}.kerst{padding:2rem 1.4rem}}
+
 
 /* PORTFOLIO */
 .portfolio{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -478,7 +488,6 @@ h1,h2,h3{text-wrap:balance}
   <a href="#" class="nav-logo">TimmersDesign</a>
   <a href="tel:+32476548643" class="nav-phone">0476 54 86 43</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="#kerst">Kerst</a></li>
     <li><a href="#diensten">Pakketten</a></li>
     <li><a href="#portfolio">Werk</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -510,36 +519,12 @@ h1,h2,h3{text-wrap:balance}
     <p class="section-sub">Van een eenvoudige website met je gegevens tot een volledig op maat gemaakte oplossing. Je weet vooraf wat het kost.</p>
   </div>
 
-  <div class="kerst" id="kerst">
-    <span class="kerst-tag">Kerst 2026</span>
-    <h3>Klaar voor de <em>feestdagen?</em></h3>
-    <p>Kerstmenu, cadeaubonnen of een oudejaarsfeest? Ik ontwerp wat je zaak deze winter nodig heeft, voor aan je raam, op straat en online.</p>
-    <div class="kerst-grid">
-      <div><b>Kerstaffiche</b> Voor je kerstmenu of actie</div>
-      <div><b>Raamsticker</b> Zodat voorbijgangers het zien</div>
-      <div><b>Social posts</b> Instagram en Facebook</div>
-      <div><b>Kerstkaarten</b> Met je logo, voor klanten of personeel</div>
-      <div><b>Cadeaubonnen</b> Het last-minute cadeau</div>
-      <div><b>Oudjaar &amp; nieuwjaar</b> Affiche voor je feest of drink</div>
-    </div>
-    <div class="kerst-prices">
-      <div><span>Kerstpakket (affiche + raamsticker + 3 posts)</span> <strong>€140</strong></div>
-      <div><span>Los ontwerp</span> <strong>€75</strong></div>
-      <div><span>Kerst- of nieuwjaarskaart</span> <strong>€75</strong></div>
-      <div><span>Drukwerk erbij</span> <strong>+€25</strong></div>
-      <a href="#contact" class="btn btn-outline">Kerstpakket aanvragen</a>
-    </div>
-    <p class="kerst-deadline">Alles inbegrepen · Bestel vóór 25 november</p>
-    <a class="kerst-affiche" href="/kerstaanbod-timmersdesign.png" target="_blank" rel="noopener"><img src="/kerstaanbod-timmersdesign.png" width="1080" height="1350" loading="lazy" alt="Kerstaffiche TimmersDesign: kerstpakket €140, los ontwerp €75, kerstkaarten €75"></a>
-  </div>
-
   <div class="spec-table">
     <div class="spec-row">
       <span class="spec-key">01: Starter</span>
       <div class="spec-body">
         <h3>Starter</h3>
         <p>Een nette website met het belangrijkste: een homepage, je contactgegevens en wat je verkoopt of aanbiedt. Genoeg om online een goede eerste indruk te maken.</p>
-        <p class="spec-guarantee" title="Klopt er iets niet met wat we hebben afgesproken? Dan herstel ik dat kosteloos binnen de eerste 14 dagen na livegang. Nieuwe wensen of extra's buiten de oorspronkelijke offerte reken ik apart aan, net als aanpassingen na die periode, tenzij je een onderhoudsabonnement hebt."><span class="info-dot">i</span> 14 dagen tevredenheidsgarantie</p>
       </div>
       <span class="spec-price">€1.100<small>eenmalig · geen btw</small></span>
     </div>
@@ -548,7 +533,6 @@ h1,h2,h3{text-wrap:balance}
       <div class="spec-body">
         <h3>Groei</h3>
         <p>Een grotere website met meerdere pagina's, een portfolio of blog, en de basis om beter gevonden te worden in Google.</p>
-        <p class="spec-guarantee" title="Klopt er iets niet met wat we hebben afgesproken? Dan herstel ik dat kosteloos binnen de eerste 14 dagen na livegang. Nieuwe wensen of extra's buiten de oorspronkelijke offerte reken ik apart aan, net als aanpassingen na die periode, tenzij je een onderhoudsabonnement hebt."><span class="info-dot">i</span> 14 dagen tevredenheidsgarantie</p>
       </div>
       <span class="spec-price">€1.650<small>eenmalig · geen btw</small></span>
     </div>
@@ -557,7 +541,6 @@ h1,h2,h3{text-wrap:balance}
       <div class="spec-body">
         <h3>Op maat</h3>
         <p>Een website of webapplicatie die ik bouw rond jouw wensen, bijvoorbeeld een boekingssysteem, een klantenportaal of een webshop.</p>
-        <p class="spec-guarantee" title="Klopt er iets niet met wat we hebben afgesproken? Dan herstel ik dat kosteloos binnen de eerste 14 dagen na livegang. Nieuwe wensen of extra's buiten de oorspronkelijke offerte reken ik apart aan, net als aanpassingen na die periode, tenzij je een onderhoudsabonnement hebt."><span class="info-dot">i</span> 14 dagen tevredenheidsgarantie</p>
       </div>
       <span class="spec-price">Prijs op<small>aanvraag</small></span>
     </div>
@@ -565,7 +548,7 @@ h1,h2,h3{text-wrap:balance}
       <span class="spec-key">04: Onderhoud</span>
       <div class="spec-body">
         <h3>Onderhoud &amp; groei</h3>
-        <p>Elke maand controleer ik of je site snel en veilig blijft. Kleine tekst- en fotoaanpassingen zijn inbegrepen, ik hou bij of de site online staat, ik maak back-ups en je krijgt voorrang als je me nodig hebt. Minimum 6 maanden.</p>
+        <p>Elke maand controleer ik of je site snel en veilig blijft, ik hou bij of de site online staat, ik maak back-ups en je krijgt voorrang als je me nodig hebt. Basis (€39): 1 kleine tekst- of fotoaanpassing per maand. Plus (€69): tot 4 aanpassingen per maand, ook nieuwe items of acties toevoegen en oude weghalen, en ik reageer binnen 2 werkdagen. Minimum 6 maanden.</p>
       </div>
       <span class="spec-price">Vanaf €39<small>/ maand</small></span>
     </div>
@@ -611,6 +594,45 @@ h1,h2,h3{text-wrap:balance}
     <a href="https://calendly.com/timmersdavy/vrijblijvend-gesprek" target="_blank" class="btn btn-outline">Meer info</a>
   </div>
 
+  <div class="ai-strip">
+    <div>
+      <h3>Quickscan van je website</h3>
+      <p>Ik zoek de 3 belangrijkste problemen van je website en zeg wat ik eraan zou doen, in gewone taal. €75, vooraf te betalen, en je krijgt het bedrag terug als korting bij een website of onderhoud.</p>
+    </div>
+    <a href="/quickscan.html" class="btn btn-outline">Meer info</a>
+  </div>
+
+  <div class="flag-strip">
+    <div class="flag-scene" role="img" aria-label="Banner van Timmers Design die zacht golft aan een paal">
+      <div class="flag-pole"></div>
+      <div id="flag-wave"></div>
+    </div>
+    <div>
+      <h3>Banners en vlaggen die opvallen</h3>
+      <p>Van een banner voor aan je gevel tot een vlag voor aan je zaak. Jij vertelt waar hij komt te hangen, ik zorg dat het materiaal daarbij past.</p>
+      <a href="#contact" class="btn btn-outline">Vraag een voorstel</a>
+    </div>
+  </div>
+  <template id="flag-tpl">
+    <div class="flag-art">
+      <div class="flag-badge"><img src="/stempel.png" alt="" width="300" height="300"></div>
+      <div><div class="flag-name">Timmers <b>Design</b></div><div class="flag-tag">Websites · Banners · Vlaggen</div></div>
+    </div>
+  </template>
+
+  <div class="bv-gallery" id="voorbeelden-banners">
+    <h3>Voorbeelden van banners en vlaggen</h3>
+    <p class="bv-intro">Vijf voorbeelden voor verzonnen zaken, zodat je ziet wat mogelijk is. Jouw ontwerp maak ik in jouw kleuren en met jouw logo.</p>
+    <div class="bv-grid">
+      <figure class="bv-item"><img src="/images/banners/gevelvlag-bb.webp" width="720" height="1440" loading="lazy" alt="Voorbeeld van een gevelvlag voor een B&amp;B, groen met een gouden lindeboom"><figcaption><b>Gevelvlag</b> voor een B&amp;B</figcaption></figure>
+      <figure class="bv-item"><img src="/images/banners/mastvlag-autohandel.webp" width="800" height="1200" loading="lazy" alt="Voorbeeld van een mastvlag voor een autohandel met de tekst Nu open in grote gele letters"><figcaption><b>Mastvlag</b> voor een autohandel</figcaption></figure>
+      <figure class="bv-item"><img src="/images/banners/rollup-praktijk.webp" width="680" height="1600" loading="lazy" alt="Voorbeeld van een roll-up banner voor een kinesitherapiepraktijk met drie diensten en openingsuren"><figcaption><b>Roll-up</b> voor een praktijk</figcaption></figure>
+      <figure class="bv-item"><img src="/images/banners/tuinbord-salon.webp" width="1680" height="1120" loading="lazy" alt="Voorbeeld van een tuinbord voor een schoonheidssalon aan huis"><figcaption><b>Tuinbord</b> voor een salon aan huis</figcaption></figure>
+      <figure class="bv-item"><img src="/images/banners/werfdoek-bouw.webp" width="2000" height="1000" loading="lazy" alt="Voorbeeld van een werfdoek voor een bouwbedrijf in geel en zwart"><figcaption><b>Werfdoek</b> voor een bouwbedrijf</figcaption></figure>
+    </div>
+    <a href="#contact" class="btn btn-outline">Vraag een voorstel</a>
+  </div>
+
   <div class="reel-strip">
     <video src="/videos/reel-verhuizen.mp4" poster="/videos/reel-verhuizen.webp" width="540" height="960" controls muted playsinline preload="none" aria-label="Kort filmpje: een mannetje klimt van een verouderde website naar een frisse nieuwe website"></video>
     <div>
@@ -628,7 +650,7 @@ h1,h2,h3{text-wrap:balance}
         <p class="s-label">Mijn werk</p>
         <h2 class="s-title">Recente<br><em>projecten</em></h2>
       </div>
-      <p class="section-sub">Een aantal websites die ik gemaakt heb voor bedrijven in de regio. Sommige zijn voorbeeldprojecten.</p>
+      <p class="section-sub">Voorbeeldprojecten: verzonnen zaken die ik ontwierp om te tonen wat ik kan bouwen.</p>
     </div>
   </div>
   <div class="p-grid">
@@ -662,7 +684,10 @@ h1,h2,h3{text-wrap:balance}
     </a>
     <a class="p-item" href="/al-fanar-tessenderlo.html">
       <div class="p-thumb" style="background-image:url('/portfolio-shots/al-fanar-tessenderlo.jpg')"></div>
-      <div class="p-meta"><h3>Al Fanar Tessenderlo</h3><span>Lokale onderneming: Voorbeeldproject</span></div>
+      <div class="p-meta"><h3>Al Fanar Tessenderlo</h3><span>Restaurant: Voorbeeldproject</span></div>
+    </a><a class="p-item" href="/demo-glasmenu/">
+      <div class="p-thumb" style="background-image:url('/portfolio-shots/brasserie-helder.jpg')"></div>
+      <div class="p-meta"><h3>Brasserie Helder</h3><span>Digitaal menu: Voorbeeldproject</span></div>
     </a><a class="p-item" href="/gouden-aar-demo.html">
           <div class="p-thumb" style="background-image:url('/images/gouden-aar-hero.webp')"></div>
           <div class="p-meta"><h3>De Gouden Aar</h3><span>Bakkerij & horeca: Voorbeeldproject</span></div>
@@ -719,7 +744,6 @@ h1,h2,h3{text-wrap:balance}
           <option>AI-medewerker</option>
           <option>Huisstijl &amp; Drukwerk</option>
           <option>Sociale media posts · vanaf €100/maand</option>
-          <option>Kerstpakket · €140</option>
         </select>
       </div>
       <div class="f-field"><label for="bericht">Bericht</label><textarea id="bericht" name="bericht" rows="4" required></textarea></div>
@@ -853,7 +877,7 @@ function handleSubmit(e){
     <button id="aimClose" aria-label="Sluiten">×</button>
   </div>
   <div class="aim-messages" id="aimMessages" aria-live="polite">
-    <div class="aim-msg bot">Hoi! Ik ben Timo, de AI-medewerker van TimmersDesign. Vraag me gerust iets over onze pakketten, prijzen of hoe we te werk gaan 👋</div>
+    <div class="aim-msg bot">Hallo, ik ben Timo, de AI-medewerker van Davy. Waarmee kan ik je helpen?</div>
   </div>
   <div class="aim-inputrow">
     <input id="aimInput" type="text" placeholder="Typ je vraag…" maxlength="500" aria-label="Je vraag aan Timo" autocomplete="off">
@@ -930,5 +954,40 @@ function handleSubmit(e){
 </script>
 <!-- ===== einde AI-medewerker chatwidget ===== -->
 
+
+<script>
+(function(){
+  var flag=document.getElementById('flag-wave'),tpl=document.getElementById('flag-tpl');
+  if(!flag||!tpl)return;
+  var N=48,slices=[],reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,running=false;
+  function build(){
+    flag.innerHTML='';slices=[];var W=flag.clientWidth;if(!W)return;
+    for(var i=0;i<N;i++){
+      var s=document.createElement('div');s.className='flag-slice';
+      var a=tpl.content.firstElementChild.cloneNode(true);
+      a.style.width=W+'px';a.style.left=(-i*W/N)+'px';
+      s.appendChild(a);flag.appendChild(s);slices.push(s);
+    }
+  }
+  function frame(t){
+    var amp=Math.min(9,flag.clientWidth/40),tt=t/1000;
+    for(var i=0;i<slices.length;i++){
+      var p=i/N,y=Math.sin(p*7-tt*2.4)*amp*p+Math.sin(p*3.5-tt*1.3)*amp*.4*p;
+      slices[i].style.transform='translateY('+y.toFixed(2)+'px)';
+      slices[i].style.filter='brightness('+(1+Math.cos(p*7-tt*2.4)*.06*p).toFixed(3)+')';
+    }
+    if(running)requestAnimationFrame(frame);
+  }
+  build();
+  if(reduce){frame(0);}
+  else if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){
+      var on=e[0].isIntersecting;
+      if(on&&!running){running=true;requestAnimationFrame(frame);}else if(!on){running=false;}
+    }).observe(flag);
+  }else{running=true;requestAnimationFrame(frame);}
+  var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(build,150)});
+})();
+</script>
 </body>
 </html>

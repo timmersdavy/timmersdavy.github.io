@@ -3,14 +3,13 @@
 > Webdesign en online zichtbaarheid voor KMO's en horeca in de Kempen (België). Eenmanszaak van Davy Timmers uit Tessenderlo-Ham. Persoonlijk, betaalbaar, zonder bureau-overhead.
 
 ## Diensten en prijzen (geen btw aangerekend, vrijgesteld als kleine onderneming)
-- Website Starter: €1.100 eenmalig. Homepage, contact, diensten- of productoverzicht. 14 dagen tevredenheidsgarantie.
+- Website Starter: €1.100 eenmalig. Homepage, contact, diensten- of productoverzicht.
 - Website Groei: €1.650 eenmalig. Meerdere pagina's, portfolio of blog, basis-SEO.
 - Website op maat: prijs op aanvraag (bv. boekingssysteem, klantenportaal).
-- Onderhoud: Basis €39/maand, Plus €69/maand (min. 6 maanden).
+- Onderhoud: Basis €39/maand (1 kleine aanpassing per maand), Plus €69/maand (tot 4 aanpassingen per maand, reactie binnen 2 werkdagen), min. 6 maanden.
 - AI-medewerker (chatbot voor klantvragen en leads): Starter vanaf €750 eenmalig + €75/maand.
 - Sociale media posts voor Facebook en Instagram: losse post €35, Basis €100/maand (4 posts), Plus €220/maand (8 posts + 4 stories).
 - Huisstijl en drukwerk (banners, vlaggen, bedrukte kleding): vanaf €75.
-- Kerstpromotie horeca 2026: kerstpakket €140 (A3-affiche + raamsticker + 3 posts voor Instagram en Facebook), los ontwerp €75 (affiche, raamsticker of kerstmenukaart), kerst- of nieuwjaarskaart met logo €75, drukwerk erbij +€25. Bestellen vóór 25 november.
 
 ## Werkgebied
 De Kempen: Tessenderlo-Ham, Beringen, Lummen, Leopoldsburg, Heusden-Zolder, Diest, Balen, Geel, Mol.
@@ -21,7 +20,7 @@ De Kempen: Tessenderlo-Ham, Beringen, Lummen, Leopoldsburg, Heusden-Zolder, Dies
 
 ## Pagina's
 - [Homepage met diensten en prijzen](https://timmersdesign.be/)
-- [Over mij](https://timmersdesign.be/over-mij)
+- [Over mij](https://timmersdesign.be/over-mij/)
 - [Blog](https://timmersdesign.be/blog/)
 - [Website laten maken in Tessenderlo-Ham](https://timmersdesign.be/website-laten-maken-ham.html)
 - [Website laten maken in Tessenderlo](https://timmersdesign.be/website-laten-maken-tessenderlo.html)
