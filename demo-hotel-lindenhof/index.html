@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Hotel Lindenhof — demo</title>
+<meta name="description" content="Demo-website door TimmersDesign voor een fictief hotel met ruime appartementen: kamers, faciliteiten en boeking.">
+<style>
+  :root{
+    --zand:#efe7d8;
+    --zand-deep:#e3d7c0;
+    --antraciet:#262524;
+    --antraciet-soft:#51504c;
+    --koper:#b9794a;
+    --koper-deep:#9a6238;
+    --wit:#fffdf9;
+    --line:rgba(38,37,36,.12);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}
+    .reveal{opacity:1!important;transform:none!important;transition:none!important;}}
+  body{
+    margin:0;
+    font-family:Georgia,"Times New Roman",serif;
+    background:var(--wit);
+    color:var(--antraciet);
+  }
+  a{color:inherit;}
+  .skip-link{
+    position:absolute;left:-999px;top:0;background:var(--koper);color:#fff;
+    padding:10px 18px;z-index:200;font-weight:700;text-decoration:none;
+  }
+  .skip-link:focus{left:0;}
+  :focus-visible{outline:3px solid var(--koper);outline-offset:3px;}
+  h1,h2,h3,.ui{
+    font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+
+  .layout{display:grid;grid-template-columns:34vw 1fr;min-height:100vh;}
+  .side{
+    position:sticky;top:0;height:100vh;
+    background:var(--antraciet);color:var(--wit);
+    display:flex;flex-direction:column;justify-content:space-between;
+    padding:6vh 3vw;
+    overflow:hidden;
+  }
+  .side::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 20% 15%, rgba(185,121,74,.25), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(185,121,74,.18), transparent 50%);
+    pointer-events:none;
+  }
+  .side>*{position:relative;z-index:1;}
+  .brandmark{margin:0;}
+  .brandmark .pre{display:block;font-family:-apple-system,sans-serif;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--koper);margin-bottom:10px;}
+  .brandmark .name{font-size:clamp(1.8rem,2.6vw,2.4rem);font-weight:400;letter-spacing:.01em;}
+  .brandmark .name em{color:var(--koper);font-style:italic;}
+
+  .side-nav{list-style:none;margin:48px 0;padding:0;display:flex;flex-direction:column;gap:16px;}
+  .side-nav a{
+    font-family:-apple-system,sans-serif;
+    text-decoration:none;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;
+    color:rgba(255,253,249,.55);
+    border-left:2px solid transparent;padding-left:14px;
+    transition:color .25s ease,border-color .25s ease;
+  }
+  .side-nav a:hover,.side-nav a:focus-visible{color:var(--wit);border-color:var(--koper);}
+
+  .side-cta{
+    display:block;background:var(--koper);color:#fff;text-align:center;
+    font-family:-apple-system,sans-serif;font-weight:700;letter-spacing:.03em;
+    text-decoration:none;padding:17px 14px;border-radius:2px;min-height:44px;
+    transition:background .2s ease;
+  }
+  .side-cta:hover{background:var(--koper-deep);}
+  .side-foot{font-family:-apple-system,sans-serif;font-size:.74rem;color:rgba(255,253,249,.45);margin-top:22px;line-height:1.7;}
+
+  main{padding:0;}
+  section{padding:11vh 6vw;max-width:760px;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{font-family:-apple-system,sans-serif;color:var(--koper-deep);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;}
+  section h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:400;margin:12px 0 26px;}
+  section p{line-height:1.75;font-size:1.08rem;max-width:58ch;color:var(--antraciet-soft);}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease;}
+  .reveal.in-view{opacity:1;transform:translateY(0);}
+
+  .hero{padding-top:14vh;}
+  .hero h1{font-weight:400;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.15;margin:10px 0 22px;}
+  .hero h1 em{font-style:italic;color:var(--koper-deep);}
+
+  .kamers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:8px;}
+  .kamer{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--wit);}
+  .kamer .swatch{height:140px;background:linear-gradient(135deg,var(--zand),var(--zand-deep));position:relative;}
+  .kamer .swatch::after{content:"";position:absolute;inset:0;background:
+    repeating-linear-gradient(115deg, rgba(38,37,36,.04) 0 2px, transparent 2px 26px);}
+  .kamer-body{padding:18px 20px;}
+  .kamer-body h3{font-size:1.05rem;font-weight:400;margin:0 0 6px;font-family:Georgia,serif;}
+  .kamer-body p{font-family:-apple-system,sans-serif;font-size:.88rem;color:var(--antraciet-soft);margin:0;}
+
+  .faciliteiten-list{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px 28px;}
+  .faciliteiten-list li{
+    font-family:-apple-system,sans-serif;font-size:.98rem;padding-left:22px;position:relative;color:var(--antraciet);
+  }
+  .faciliteiten-list li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--koper);}
+
+  .omgeving-strip{display:flex;gap:14px;margin-top:10px;flex-wrap:wrap;}
+  .omgeving-strip span{
+    font-family:-apple-system,sans-serif;font-size:.8rem;letter-spacing:.04em;
+    border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--antraciet-soft);
+  }
+
+  table.prijzen{border-collapse:collapse;width:100%;max-width:520px;margin-top:10px;font-family:-apple-system,sans-serif;}
+  table.prijzen th,table.prijzen td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);}
+  table.prijzen th{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--antraciet-soft);font-weight:700;}
+  table.prijzen td.prijs{font-weight:700;color:var(--koper-deep);font-size:1.05rem;}
+
+  .contact address{font-style:normal;line-height:2;font-family:-apple-system,sans-serif;color:var(--antraciet-soft);}
+  .boek-knop{
+    display:inline-block;background:var(--antraciet);color:var(--wit);font-family:-apple-system,sans-serif;
+    font-weight:700;letter-spacing:.03em;text-decoration:none;padding:16px 26px;border-radius:2px;margin-top:18px;min-height:44px;
+  }
+
+  @media (max-width:860px){
+    .layout{grid-template-columns:1fr;}
+    .side{position:static;height:auto;}
+    .side-nav{flex-direction:row;flex-wrap:wrap;gap:10px 20px;margin:24px 0;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#inhoud">Naar inhoud</a>
+
+<div class="layout">
+  <aside class="side">
+    <div>
+      <p class="brandmark">
+        <span class="pre">Boutique hotel</span>
+        <span class="name">Linden<em>hof</em></span>
+      </p>
+      <nav aria-label="Paginasecties">
+        <ul class="side-nav">
+          <li><a href="#inhoud">Start</a></li>
+          <li><a href="#kamers">Appartementen</a></li>
+          <li><a href="#faciliteiten">Faciliteiten</a></li>
+          <li><a href="#omgeving">Omgeving</a></li>
+          <li><a href="#prijzen">Tarieven</a></li>
+          <li><a href="#contact">Boeken</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div>
+      <a class="side-cta" href="mailto:info@hotellindenhof-demo.be">Boek uw verblijf</a>
+      <p class="side-foot">Demo-website door TimmersDesign.<br>Fictieve zaak, enkel ter illustratie.</p>
+    </div>
+  </aside>
+
+  <main id="inhoud">
+    <section class="hero reveal">
+      <p class="eyebrow">Tessenderlo-Ham &middot; Limburg</p>
+      <h1>Ruime appartementen,<br><em>rustig gelegen</em></h1>
+      <p>Acht volledig ingerichte appartementen in een voormalige hoeve, op wandelafstand van het centrum en omringd door groen. Ideaal voor een rustige midweek of een lang weekend.</p>
+    </section>
+
+    <section id="kamers" class="reveal">
+      <p class="eyebrow">Verblijf</p>
+      <h2>Appartementen</h2>
+      <p>Elk appartement is anders ingericht, met een eigen keuken, zitruimte en balkon of terras.</p>
+      <div class="kamers-grid">
+        <div class="kamer">
+          <div class="swatch"></div>
+          <div class="kamer-body"><h3>Studio Linde</h3><p>1&ndash;2 pers. &middot; 38 m&sup2;</p></div>
+        </div>
+        <div class="kamer">
+          <div class="swatch"></div>
+          <div class="kamer-body"><h3>Appartement Berk</h3><p>2&ndash;4 pers. &middot; 62 m&sup2;</p></div>
+        </div>
+        <div class="kamer">
+          <div class="swatch"></div>
+          <div class="kamer-body"><h3>Suite Eik</h3><p>2&ndash;3 pers. &middot; 54 m&sup2; &middot; terras</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faciliteiten" class="reveal">
+      <p class="eyebrow">Comfort</p>
+      <h2>Faciliteiten</h2>
+      <ul class="faciliteiten-list">
+        <li>Gratis parking op het domein</li>
+        <li>Rolstoeltoegankelijk gelijkvloers appartement</li>
+        <li>Ontbijtmand op aanvraag</li>
+        <li>Gratis wifi</li>
+        <li>Fietsenstalling</li>
+        <li>Huisdieren welkom na overleg</li>
+      </ul>
+    </section>
+
+    <section id="omgeving" class="reveal">
+      <p class="eyebrow">Ligging</p>
+      <h2>Omgeving</h2>
+      <p>Op wandelafstand van het centrum van Tessenderlo-Ham, met wandel- en fietsroutes door de Kempen vlak voor de deur.</p>
+      <div class="omgeving-strip">
+        <span>10 min. wandelen naar centrum</span>
+        <span>Fietsroutes vanaf de deur</span>
+        <span>20 min. rijden naar Hasselt</span>
+      </div>
+    </section>
+
+    <section id="prijzen" class="reveal">
+      <p class="eyebrow">Tarieven</p>
+      <h2>Prijsindicatie per nacht</h2>
+      <table class="prijzen">
+        <thead><tr><th>Appartement</th><th>Vanaf</th></tr></thead>
+        <tbody>
+          <tr><td>Studio Linde</td><td class="prijs">&euro;95</td></tr>
+          <tr><td>Appartement Berk</td><td class="prijs">&euro;135</td></tr>
+          <tr><td>Suite Eik</td><td class="prijs">&euro;160</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <p class="eyebrow">Reservatie</p>
+      <h2>Boek uw verblijf</h2>
+      <address>
+        Hoevestraat 4, Tessenderlo-Ham<br>
+        Incheck vanaf 15u &middot; uitcheck tot 11u<br>
+        <a href="mailto:info@hotellindenhof-demo.be">info@hotellindenhof-demo.be</a>
+      </address>
+      <a class="boek-knop" href="mailto:info@hotellindenhof-demo.be">Vraag beschikbaarheid</a>
+    </section>
+  </main>
+</div>
+
+<script>
+(() => {
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in-view')); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in-view'); });
+  }, { threshold: 0.15 });
+  els.forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
