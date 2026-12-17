@@ -87,6 +87,22 @@
     padding:14px 18px;border-top:1px solid var(--line);
   }
 
+  /* ---- proces van a tot z ---- */
+  .proces-grid{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:30px;}
+  .proces-step{margin:0;flex:1;min-width:220px;}
+  .proces-step img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;}
+  .proces-step figcaption{font-family:-apple-system,sans-serif;font-size:.82rem;color:var(--antraciet-soft);margin-top:10px;text-align:center;}
+  .proces-arrow{font-size:1.8rem;color:var(--koper);flex:0 0 auto;}
+  .proces-step-cta{display:flex;align-items:center;justify-content:center;}
+  .proces-link{
+    display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--antraciet);
+    font-family:-apple-system,sans-serif;font-weight:700;font-size:.92rem;border:1px dashed var(--koper);
+    border-radius:10px;padding:24px 16px;text-align:center;min-height:44px;width:100%;
+  }
+  .proces-link-icon{font-size:1.6rem;color:var(--koper);}
+  .proces-link:hover{background:var(--zand);}
+  @media (max-width:760px){ .proces-arrow{transform:rotate(90deg);} }
+
   /* ---- plattegrond sectie ---- */
   .plan-wrap{
     display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:start;margin-top:30px;
@@ -195,6 +211,30 @@
       <img src="../portfolio-3d-assets/hotel-lindenhof-render.jpg" alt="Isometrische 3D-render van Hotel Lindenhof, opgebouwd vanuit de plattegrond: lobby, gang en drie verblijven" loading="lazy">
       <figcaption>3D-render gegenereerd op basis van de plattegrond hieronder &mdash; zelfde indeling, zelfde verhoudingen.</figcaption>
     </figure>
+  </section>
+
+  <section id="proces" class="reveal">
+    <p class="eyebrow">Van A tot Z</p>
+    <h2>Het hele traject: van blauwdruk tot werkende site</h2>
+    <p class="lead">Zo is deze demo opgebouwd: eerst een klassieke blauwdruk met de echte maten, daarna een 3D-render op basis van diezelfde indeling, en tot slot de werkende plattegrond hieronder waarmee een bezoeker zelf een kamer kiest.</p>
+    <div class="proces-grid">
+      <figure class="proces-step">
+        <img src="../portfolio-3d-assets/hotel-lindenhof-blauwdruk.jpg" alt="Klassieke blauwdruk van Hotel Lindenhof met maatlijnen" loading="lazy">
+        <figcaption>1. Blauwdruk met de echte maten</figcaption>
+      </figure>
+      <span class="proces-arrow" aria-hidden="true">&rarr;</span>
+      <figure class="proces-step">
+        <img src="../portfolio-3d-assets/hotel-lindenhof-render.jpg" alt="3D-render gegenereerd uit de blauwdruk" loading="lazy">
+        <figcaption>2. 3D-render uit diezelfde blauwdruk</figcaption>
+      </figure>
+      <span class="proces-arrow" aria-hidden="true">&rarr;</span>
+      <figure class="proces-step proces-step-cta">
+        <a class="proces-link" href="#kiezen">
+          <span class="proces-link-icon" aria-hidden="true">&darr;</span>
+          <span>3. Interactieve plattegrond hieronder</span>
+        </a>
+      </figure>
+    </div>
   </section>
 
   <section id="kiezen" class="reveal">
